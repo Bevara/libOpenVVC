@@ -24,7 +24,8 @@
         "mm_solver_1.0.5",
         "mm_solver_1.0.6",
         "mm_solver_1.0.7",
-        "mm_solver_1.0.8"
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9"
     ],
     "runtime": {
         "vvcdec": {
